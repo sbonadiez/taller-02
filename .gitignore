@@ -1,0 +1,26 @@
+# Node modules
+/node_modules/
+
+# Build outputs
+/dist/
+/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables (claves secretas locales)
+.env
+.env.*   # .env.local, .env.test, etc.
+
+# Coverage reports
+/coverage/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de editores
+.vscode/
+.idea/
